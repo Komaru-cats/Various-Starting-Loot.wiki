@@ -1,4 +1,4 @@
-## Table of Contents  
+
   * [Alpha islands](#alpha-islands)
   * [Alpha islands winter](#alpha-islands-winter)
   * [Alpine highlands](#alpine-highlands)
