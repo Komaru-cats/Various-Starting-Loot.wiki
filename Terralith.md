@@ -1,4 +1,4 @@
-## Table of Contents  
+# Biomes
   * [Alpha islands](#alpha-islands)
       * [Groups of possible items](#groups-of-possible-items)
   * [Alpha islands winter](#alpha-islands-winter)
